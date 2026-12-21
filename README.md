@@ -135,4 +135,4 @@ dump/
 
 ---
 
-Made for CSA Online learners at [ICT Academy of Kerala](https://ictkerala.org).
+Made for CSA Online learners at ICTAK
